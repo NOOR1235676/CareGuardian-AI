@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PyInstaller output (the .spec file is kept)
+build/
+dist/
+
+# Local data (raw audio/video is never committed - privacy, NFR-09)
+data/raw/
+*.wav
+*.mp4
+*.avi
+*.db
+*.sqlite3
+
+# Local settings
+config.local.json
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

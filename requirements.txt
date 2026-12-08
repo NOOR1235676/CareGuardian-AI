@@ -1,0 +1,7 @@
+# Hardware link
+pyserial==3.5
+
+# Add further packages here as each module is built, e.g.
+# openai-whisper / faster-whisper, mediapipe, opencv-python,
+# scikit-learn, numpy, pandas, rapidfuzz, streamlit, plotly,
+# fastapi, uvicorn, pydantic, requests, pyttsx3, pyinstaller, pytest
