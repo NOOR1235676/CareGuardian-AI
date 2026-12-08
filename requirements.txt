@@ -1,7 +1,34 @@
-# Hardware link
-pyserial==3.5
+# CareGuardian AI - Python 3.13
+# Install everything:  pip install -r requirements.txt
 
-# Add further packages here as each module is built, e.g.
-# openai-whisper / faster-whisper, mediapipe, opencv-python,
-# scikit-learn, numpy, pandas, rapidfuzz, streamlit, plotly,
-# fastapi, uvicorn, pydantic, requests, pyttsx3, pyinstaller, pytest
+# Hardware link and core logic
+pyserial>=3.5
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+rapidfuzz>=3.9
+pyttsx3>=2.90
+
+# Voice (Whisper)
+faster-whisper>=1.1
+sounddevice>=0.5
+
+# Pose (MediaPipe) and camera
+mediapipe>=0.10.20
+opencv-python>=4.10
+
+# Dashboard
+streamlit>=1.40
+plotly>=5.24
+
+# REST API and client
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+requests>=2.32
+
+# Testing and packaging
+pytest>=8.0
+httpx>=0.27
+pyinstaller>=6.10

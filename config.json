@@ -1,0 +1,23 @@
+{
+  "serial": {
+    "port": "COM4",
+    "baud": 115200
+  },
+  "sensor": {
+    "bed_zone_cm": [20, 100]
+  },
+  "thresholds": {
+    "intent": 0.75,
+    "gesture": 0.70,
+    "fall_confirm": 0.70,
+    "fall_suspect": 0.45,
+    "inactivity_s": 120.0,
+    "duplicate_window_s": 30.0
+  },
+  "voice": {
+    "model_size": "base"
+  },
+  "pose": {
+    "camera_index": 0
+  }
+}

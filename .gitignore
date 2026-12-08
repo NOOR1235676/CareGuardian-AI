@@ -10,11 +10,21 @@ dist/
 
 # Local data (raw audio/video is never committed - privacy, NFR-09)
 data/raw/
+data/voice_test/
 *.wav
 *.mp4
 *.avi
 *.db
+*.db-wal
+*.db-shm
 *.sqlite3
+data/live_status.json
+data/live_frame.jpg
+data/*_synthetic.csv
+data/results/synthetic_*
+
+# Downloaded pretrained model (auto-downloaded on first use)
+models/*.task
 
 # Local settings
 config.local.json

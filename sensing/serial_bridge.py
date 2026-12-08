@@ -50,6 +50,9 @@ class ArduinoBridge:
         }
         # optional callback(distance_cm or None, arduino_millis or None)
         self.on_reading = None
+        # optional callback() after every (re)connect, e.g. to resend
+        # the LED state that was lost when the UNO reset
+        self.on_connect = None
         self._stop = threading.Event()
         self._thread = None
 
@@ -126,6 +129,11 @@ class ArduinoBridge:
                 self.ser = ser
                 self.last_valid = time.time()
                 print("[bridge] connected to", self.port)
+                if self.on_connect:
+                    try:
+                        self.on_connect()
+                    except Exception as e:
+                        print("[bridge] on_connect error:", e)
                 return True
 
         ser.close()
